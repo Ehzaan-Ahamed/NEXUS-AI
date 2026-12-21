@@ -1,0 +1,23 @@
+Date,Product,Category,Region,Units_Sold,Unit_Price,Revenue,Profit,Discount_Pct
+2026-10-02,CloudSync Pro,SaaS,North America,120,1200,144000,51840,5.0
+2026-10-06,DataPulse Suite,Analytics,Europe,68,1750,119000,41650,7.0
+2026-10-11,ShieldGuard IAM,Security,North America,92,1200,110400,41952,3.0
+2026-10-15,FlowMate Hub,Automation,APAC,60,1500,90000,30600,6.0
+2026-10-21,EdgeConnect API,Infrastructure,Europe,74,1500,111000,37740,4.0
+2026-10-26,PulseBot Copilot,AI,North America,46,2100,96600,36708,
+2026-11-03,CloudSync Pro,SaaS,Europe,108,1200,129600,46656,4.0
+2026-11-08,DataPulse Suite,Analytics,APAC,82,1750,143500,50225,7.5
+2026-11-12,VaultKey KMS,Security,North America,54,1400,75600,27216,2.0
+2026-11-17,ShieldGuard IAM,Security,Europe,78,1200,93600,35568,5.0
+2026-11-22,FlowMate Hub,Automation,North America,88,1500,132000,44880,6.5
+2026-11-27,StreamLine ETL,Data,APAC,42,1650,69300,22869,9.0
+2026-12-02,EdgeConnect API,Infrastructure,North America,66,1500,99000,33660,3.5
+2026-12-06,CloudSync Pro,SaaS,APAC,115,1200,138000,49680,5.0
+2026-12-10,DataPulse Suite,Analytics,North America,290,1750,507500,177625,
+2026-12-14,PulseBot Copilot,AI,Europe,58,2100,121800,46284,4.5
+2026-12-17,ShieldGuard IAM,Security,APAC,70,1200,84000,31920,3.0
+2026-12-19,FlowMate Hub,Automation,Europe,72,1500,108000,36720,5.5
+2026-12-20,VaultKey KMS,Security,Europe,49,1400,68600,24696,2.5
+2026-12-21,StreamLine ETL,Data,North America,56,1650,92400,30492,7.0
+2026-10-02,CloudSync Pro,SaaS,North America,120,1200,144000,51840,5.0
+2026-11-08,DataPulse Suite,Analytics,APAC,82,1750,143500,50225,7.5
